@@ -1,4 +1,11 @@
 {
   "extends": "./tsconfig.base.json",
-  "compilerOptions": {}
+  "compilerOptions": {},
+  "exclude": [
+    "**/dist/**",
+    "**/.svelte-kit/**",
+    "**/.wrangler/**",
+    "**/test-results/**",
+    "**/playwright-report/**"
+  ]
 }

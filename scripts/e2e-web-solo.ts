@@ -120,7 +120,7 @@ try {
 
   const web = spawnPrefixed({
     name: 'web',
-    cmd: ['bunx', '--bun', 'vite', 'dev', '--host', '127.0.0.1', '--port', webPort, '--strictPort'],
+    cmd: [process.execPath, 'x', '--bun', 'vite', 'dev', '--host', '127.0.0.1', '--port', webPort, '--strictPort'],
     cwd: resolve(root, 'apps/web'),
     env: {
       ...process.env,

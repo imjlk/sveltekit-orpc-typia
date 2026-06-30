@@ -3,6 +3,7 @@ const projects = [
   'packages/auth-hasher-client/tsconfig.json',
   'packages/auth-hasher-better-auth-adapter/tsconfig.json',
   'packages/auth-hasher/tsconfig.json',
+  'packages/api/tsconfig.json',
   'apps/api/tsconfig.json',
   'apps/auth-hasher-worker/tsconfig.json',
   'apps/worker-content/tsconfig.json',

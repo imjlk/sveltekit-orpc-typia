@@ -4,17 +4,17 @@
 	"version": "0.2.0",
 	"type": "module",
   "scripts": {
-    "dev": "(test -f ../../packages/shared/dist/index.js || bun run --cwd ../../packages/shared build) && bunx --bun vite dev",
+    "dev": "(test -f ../../packages/shared/dist/index.js || bun run --cwd ../../packages/shared build) && bun x --bun vite dev",
     "dev:cf": "(test -f ../../packages/shared/dist/index.js || bun run --cwd ../../packages/shared build) && bun run build && wrangler pages dev .svelte-kit/cloudflare --port 5173",
-    "build": "(test -f ../../packages/shared/dist/index.js || bun run --cwd ../../packages/shared build) && bunx --bun vite build",
-    "preview": "bunx --bun vite preview",
+    "build": "(test -f ../../packages/shared/dist/index.js || bun run --cwd ../../packages/shared build) && bun x --bun vite build",
+    "preview": "bun x --bun vite preview",
     "prepare": "bun node_modules/@sveltejs/kit/svelte-kit.js sync || echo ''",
     "types:cf": "wrangler types src/cloudflare-env.d.ts --include-runtime false --strict-vars false",
     "types:cf:check": "wrangler types src/cloudflare-env.d.ts --include-runtime false --strict-vars false --check",
     "check": "(test -f ../../packages/shared/dist/index.js || bun run --cwd ../../packages/shared build) && bun node_modules/@sveltejs/kit/svelte-kit.js sync && bun scripts/write-route-type-stubs.ts && bun node_modules/typescript/bin/tsc -p ./tsconfig.json --noEmit",
     "check:watch": "(test -f ../../packages/shared/dist/index.js || bun run --cwd ../../packages/shared build) && bun node_modules/@sveltejs/kit/svelte-kit.js sync && bun scripts/write-route-type-stubs.ts && bun node_modules/typescript/bin/tsc -p ./tsconfig.json --noEmit --watch --preserveWatchOutput",
-    "test:e2e": "(test -f ../../packages/shared/dist/index.js || bun run --cwd ../../packages/shared build) && bunx playwright test",
-    "test:e2e:solo": "bun run --cwd ../../packages/shared build && bunx playwright test -c playwright.solo.config.ts"
+    "test:e2e": "(test -f ../../packages/shared/dist/index.js || bun run --cwd ../../packages/shared build) && bun x playwright test",
+    "test:e2e:solo": "bun run --cwd ../../packages/shared build && bun x playwright test -c playwright.solo.config.ts"
   },
 	"devDependencies": {
 		"@cloudflare/workers-types": "^4.20260628.1",

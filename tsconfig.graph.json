@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@repo/api": ["./packages/api/src/index.ts"],
+      "@repo/auth-hasher": ["./packages/auth-hasher/src/index.ts"],
+      "@repo/auth-hasher-better-auth-adapter": ["./packages/auth-hasher-better-auth-adapter/src/index.ts"],
+      "@repo/auth-hasher-client": ["./packages/auth-hasher-client/src/index.ts"],
+      "@repo/auth-hasher-contracts": ["./packages/auth-hasher-contracts/src/index.ts"],
+      "@repo/db": ["./packages/db/src/index.ts"],
+      "@repo/db/*": ["./packages/db/src/*"],
+      "@repo/gateway": ["./packages/gateway/src/index.ts"],
+      "@repo/shared": ["./packages/shared/src/index.ts"],
+      "@repo/shared/*": ["./packages/shared/src/*"]
+    }
+  },
+  "include": ["apps/**/*.ts", "packages/**/*.ts", "scripts/**/*.ts"],
+  "exclude": [
+    "**/dist/**",
+    "**/.svelte-kit/**",
+    "**/.wrangler/**",
+    "**/test-results/**",
+    "**/playwright-report/**"
+  ]
+}
