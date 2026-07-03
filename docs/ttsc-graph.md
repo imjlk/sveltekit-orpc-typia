@@ -23,13 +23,14 @@ bun run graph:ttsc dump
 
 By default, the repo wrapper uses `tsconfig.graph.json`, which maps workspace packages to source files instead of generated `dist` package exports. Override it with `TTSC_GRAPH_TSCONFIG` or pass `--tsconfig` explicitly.
 
-`tsconfig.graph.json` is a graph entrypoint, not a replacement for `bun run check`. It intentionally spans multiple apps, packages, and scripts, while SvelteKit type generation still belongs to the app check command.
+`tsconfig.graph.json` is a graph entrypoint, not a replacement for `bun run check`. It intentionally spans non-SvelteKit TypeScript apps, packages, and scripts, while SvelteKit source uses `apps/web/tsconfig.json` so generated route types and app aliases stay in scope.
 
 Build a focused graph when you already know the layer you are inspecting:
 
 ```bash
 bun run graph:ttsc dump --tsconfig packages/shared/tsconfig.json
 bun run graph:ttsc dump --tsconfig packages/api/tsconfig.graph.json
+bun run graph:ttsc dump --tsconfig packages/db/tsconfig.json
 bun run graph:ttsc dump --tsconfig apps/web/tsconfig.json
 ```
 
@@ -84,7 +85,7 @@ it uses this workspace's `ttsc`, platform binary, and source-first graph tsconfi
 
 Use the smallest graph that answers the question:
 
-- `tsconfig.graph.json`: broad source-first repository orientation across TypeScript apps, packages, and scripts.
+- `tsconfig.graph.json`: broad source-first repository orientation across non-SvelteKit TypeScript apps, packages, and scripts.
 - `packages/shared/tsconfig.json`: contracts, typia schemas, transport helpers, and OpenAPI-facing shared code.
 - `packages/api/tsconfig.graph.json`: oRPC router implementations and reusable `/rpc` or `/api` fetch handlers, resolved against source packages.
 - `packages/db/tsconfig.json`: Drizzle schema, migrations helpers, and runtime adapters.

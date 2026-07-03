@@ -14,7 +14,17 @@
       "@repo/shared/*": ["./packages/shared/src/*"]
     }
   },
-  "include": ["apps/**/*.ts", "packages/**/*.ts", "scripts/**/*.ts"],
+  "include": [
+    "apps/api/**/*.ts",
+    "apps/auth-hasher-worker/**/*.ts",
+    "apps/worker-content/**/*.ts",
+    "apps/worker-edge-guard/**/*.ts",
+    "apps/worker-meta/**/*.ts",
+    "apps/worker-og/**/*.ts",
+    "apps/worker-post-events/**/*.ts",
+    "packages/**/*.ts",
+    "scripts/**/*.ts"
+  ],
   "exclude": [
     "**/dist/**",
     "**/.svelte-kit/**",
