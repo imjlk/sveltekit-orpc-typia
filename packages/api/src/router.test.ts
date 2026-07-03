@@ -66,8 +66,13 @@ const createTestClient = async (
     }),
   });
 
-  const fetch: typeof globalThis.fetch = (input, init) =>
-    handler(input instanceof Request ? input : new Request(input, init));
+  const fetch = Object.assign(
+    (input: Parameters<typeof globalThis.fetch>[0], init?: Parameters<typeof globalThis.fetch>[1]) =>
+      handler(input instanceof Request ? input : new Request(input, init)),
+    {
+      preconnect: (_url: string | URL) => undefined,
+    },
+  ) satisfies typeof globalThis.fetch;
 
   const client: ContractRouterClient<typeof appContract> = createORPCClient(
     new RPCLink({

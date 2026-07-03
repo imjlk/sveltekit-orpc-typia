@@ -6,7 +6,7 @@ alwaysApply: false
 
 Use Bun across the repo.
 
-- Use `bun`, `bun run`, `bun test`, and `bunx` instead of Node/npm/pnpm/yarn wrappers.
+- Use `bun`, `bun run`, `bun test`, and `bun x` instead of Node/npm/pnpm/yarn wrappers.
 - Prefer Bun-native process APIs such as `Bun.spawn`.
 - Prefer `Bun.file` or `Bun.write` for new file IO unless an existing script already depends on Node stdlib helpers.
 
@@ -95,6 +95,9 @@ Keep that positioning honest in code and docs.
 - Web e2e: `bun run test:e2e`
 - Generate OpenAPI: `bun run gen:openapi`
 - Verify checked-in OpenAPI output: `bun run verify:openapi`
+- TypeScript graph MCP server: `bun run graph:ttsc`
+- TypeScript graph dump: `bun run graph:ttsc dump`
+- TypeScript graph viewer: `bun run graph:ttsc:view`
 
 ## Domain Change Workflow
 
@@ -168,6 +171,7 @@ When contracts change, regenerate the checked-in specs:
 
 - Prefer fixing behavior in `packages/shared`, `packages/api`, or `packages/gateway` before patching runtime apps.
 - Keep oRPC and OpenAPI behavior aligned.
+- For TypeScript architecture, symbol lookup, and call-flow questions, prefer the `@ttsc/graph` MCP server or `bun run graph:ttsc dump --tsconfig <path>` before broad source crawling. The default graph command uses `tsconfig.graph.json` for source-first workspace aliases. Use normal file reads for exact source text, Svelte markup, SQL, JSONC config, docs, generated output, and non-TypeScript files.
 - Shared transport and error normalization lives in:
   - `packages/api/src/handler.ts`
   - `packages/api/src/openapi.ts`

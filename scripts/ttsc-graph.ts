@@ -6,6 +6,20 @@ const repoRoot = path.resolve(import.meta.dir, '..');
 const requireFromRepo = createRequire(path.join(repoRoot, 'package.json'));
 const graphPackageJson = requireFromRepo.resolve('@ttsc/graph/package.json');
 const graphBin = path.join(path.dirname(graphPackageJson), 'lib/bin.js');
+const defaultTsconfig = process.env.TTSC_GRAPH_TSCONFIG ?? 'tsconfig.graph.json';
+
+const withDefaultTsconfig = (args: string[]) => {
+  if (args.some((arg) => arg === '--tsconfig' || arg === '-p' || arg.startsWith('--tsconfig='))) {
+    return args;
+  }
+
+  const defaultArgs = ['--tsconfig', defaultTsconfig];
+  if (args[0] === 'dump' || args[0] === 'view') {
+    return [args[0], ...defaultArgs, ...args.slice(1)];
+  }
+
+  return [...defaultArgs, ...args];
+};
 
 const resolveNativeGraphBinary = () => {
   if (process.env.TTSC_GRAPH_BINARY && path.isAbsolute(process.env.TTSC_GRAPH_BINARY)) {
@@ -29,7 +43,7 @@ if (nativeGraphBinary) {
 }
 
 const child = Bun.spawn({
-  cmd: [process.execPath, graphBin, ...process.argv.slice(2)],
+  cmd: [process.execPath, graphBin, ...withDefaultTsconfig(process.argv.slice(2))],
   cwd: repoRoot,
   stdin: 'inherit',
   stdout: 'inherit',
