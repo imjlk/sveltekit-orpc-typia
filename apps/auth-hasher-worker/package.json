@@ -11,9 +11,9 @@
 		"test": "bun test src/fetch-handler.test.ts src/kernel-node.test.ts"
 	},
 	"devDependencies": {
-		"@cloudflare/workers-types": "^4.20260628.1",
+		"@cloudflare/workers-types": "^4.20260702.1",
 		"typescript": "7.0.2",
-		"wrangler": "^4.105.0"
+		"wrangler": "^4.107.1"
 	},
 	"dependencies": {
 		"@repo/auth-hasher-contracts": "workspace:*"

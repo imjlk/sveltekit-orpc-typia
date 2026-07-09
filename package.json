@@ -30,7 +30,7 @@
     "packages/*"
   ],
   "overrides": {
-    "@cloudflare/workers-types": "4.20260628.1",
+    "@cloudflare/workers-types": "4.20260702.1",
     "@typia/interface": "13.0.0",
     "@typia/utils": "13.0.0"
   },

@@ -17,24 +17,24 @@
     "test:e2e:solo": "bun run --cwd ../../packages/shared build && bun x playwright test -c playwright.solo.config.ts"
   },
 	"devDependencies": {
-		"@cloudflare/workers-types": "^4.20260628.1",
+		"@cloudflare/workers-types": "^4.20260702.1",
 		"@types/bun": "^1.3.14",
 		"@playwright/test": "1.61.1",
 		"@sveltejs/adapter-cloudflare": "^7.2.9",
-		"@sveltejs/kit": "^2.68.0",
-		"@sveltejs/vite-plugin-svelte": "^7.1.2",
+		"@sveltejs/kit": "^2.69.2",
+		"@sveltejs/vite-plugin-svelte": "^7.2.0",
 		"@ttsc/unplugin": "0.18.0",
 		"svelte": "^5.56.4",
 		"typescript": "7.0.2",
 		"typia": "13.0.0",
-		"vite": "^8.1.0",
-		"wrangler": "^4.105.0"
+		"vite": "^8.1.4",
+		"wrangler": "^4.107.1"
 	},
 	"dependencies": {
-		"@orpc/client": "^1.14.6",
-		"@orpc/contract": "^1.14.6",
-		"@orpc/openapi": "^1.14.6",
-		"@orpc/server": "^1.14.6",
+		"@orpc/client": "^1.14.7",
+		"@orpc/contract": "^1.14.7",
+		"@orpc/openapi": "^1.14.7",
+		"@orpc/server": "^1.14.7",
 		"@repo/auth-hasher-better-auth-adapter": "workspace:*",
 		"@repo/auth-hasher-client": "workspace:*",
 		"@repo/auth-hasher-contracts": "workspace:*",
@@ -43,7 +43,7 @@
 		"@repo/db": "workspace:*",
 		"@repo/shared": "workspace:*",
 		"@tanstack/svelte-form": "^1.33.0",
-		"better-auth": "^1.6.22",
+		"better-auth": "^1.6.23",
 		"drizzle-orm": "^0.45.2"
 	}
 }
