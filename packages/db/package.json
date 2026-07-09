@@ -54,7 +54,7 @@
     "db:migrate:pg": "drizzle-kit migrate --config drizzle.pg.config.ts"
   },
   "peerDependencies": {
-    "typescript": "7.0.1-rc"
+    "typescript": "7.0.2"
   },
   "dependencies": {
     "drizzle-orm": "^0.45.2",

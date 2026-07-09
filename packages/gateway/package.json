@@ -12,10 +12,10 @@
     }
   },
   "peerDependencies": {
-    "typescript": "7.0.1-rc"
+    "typescript": "7.0.2"
   },
   "dependencies": {
-    "@orpc/server": "^1.14.6",
+    "@orpc/server": "^1.14.7",
     "@repo/api": "workspace:*",
     "@repo/db": "workspace:*",
     "@repo/shared": "workspace:*",

@@ -20,8 +20,6 @@ const external = [
   '@orpc/*',
   '@repo/*',
   '@standard-schema/*',
-  'typia',
-  'typia/*',
 ];
 
 const collectEntryPoints = async () => {
