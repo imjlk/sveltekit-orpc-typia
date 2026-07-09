@@ -26,7 +26,7 @@
         "@repo/auth-hasher-contracts": "workspace:*",
       },
       "devDependencies": {
-        "@cloudflare/workers-types": "^4.20260702.1",
+        "@cloudflare/workers-types": "^5.20260708.1",
         "typescript": "7.0.2",
         "wrangler": "^4.107.1",
       },
@@ -51,7 +51,7 @@
         "drizzle-orm": "^0.45.2",
       },
       "devDependencies": {
-        "@cloudflare/workers-types": "^4.20260702.1",
+        "@cloudflare/workers-types": "^5.20260708.1",
         "@playwright/test": "1.61.1",
         "@sveltejs/adapter-cloudflare": "^7.2.9",
         "@sveltejs/kit": "^2.69.2",
@@ -73,7 +73,7 @@
         "@repo/shared": "workspace:*",
       },
       "devDependencies": {
-        "@cloudflare/workers-types": "^4.20260702.1",
+        "@cloudflare/workers-types": "^5.20260708.1",
         "typescript": "7.0.2",
         "wrangler": "^4.107.1",
       },
@@ -84,7 +84,7 @@
         "@repo/shared": "workspace:*",
       },
       "devDependencies": {
-        "@cloudflare/workers-types": "^4.20260702.1",
+        "@cloudflare/workers-types": "^5.20260708.1",
         "typescript": "7.0.2",
         "wrangler": "^4.107.1",
       },
@@ -97,7 +97,7 @@
         "@repo/shared": "workspace:*",
       },
       "devDependencies": {
-        "@cloudflare/workers-types": "^4.20260702.1",
+        "@cloudflare/workers-types": "^5.20260708.1",
         "typescript": "7.0.2",
         "wrangler": "^4.107.1",
       },
@@ -109,7 +109,7 @@
         "@repo/shared": "workspace:*",
       },
       "devDependencies": {
-        "@cloudflare/workers-types": "^4.20260702.1",
+        "@cloudflare/workers-types": "^5.20260708.1",
         "typescript": "7.0.2",
         "wrangler": "^4.107.1",
       },
@@ -122,7 +122,7 @@
         "drizzle-orm": "^0.45.2",
       },
       "devDependencies": {
-        "@cloudflare/workers-types": "^4.20260702.1",
+        "@cloudflare/workers-types": "^5.20260708.1",
         "typescript": "7.0.2",
         "wrangler": "^4.107.1",
       },
@@ -227,7 +227,7 @@
     },
   },
   "overrides": {
-    "@cloudflare/workers-types": "4.20260702.1",
+    "@cloudflare/workers-types": "5.20260708.1",
     "@typia/interface": "13.0.0",
     "@typia/utils": "13.0.0",
   },
@@ -266,7 +266,7 @@
 
     "@cloudflare/workerd-windows-64": ["@cloudflare/workerd-windows-64@1.20260702.1", "", { "os": "win32", "cpu": "x64" }, "sha512-84X5kRiUo9vUEWAaj/vOamPqQJK21KOUWuQ48MccFbzG+LPCZP0EGb36dQZd1OmKoZ1dYHPWB0zBAoI7tygc2w=="],
 
-    "@cloudflare/workers-types": ["@cloudflare/workers-types@4.20260702.1", "", {}, "sha512-mOhf5TUEB1m2vPrxtqoIGfz0fUC9xyxRDx5gWHy5s+OCo6dcV+g7wI1R7gYCMFohhqF/2y2xeKVwMwCJjfn/WA=="],
+    "@cloudflare/workers-types": ["@cloudflare/workers-types@5.20260708.1", "", {}, "sha512-FSRyCsxALKmmNnk/2HMkTiX9Iz9yqTiTWX/BJZdffGznMSunXmQgb3mKy9wGBX2BCTLOuRYWL36uh7/3Gm05Eg=="],
 
     "@cspotcode/source-map-support": ["@cspotcode/source-map-support@0.8.1", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.9" } }, "sha512-IchNf6dN4tHoMFIn/7OE8LWZ19Y6q/67Bmf6vnGREv8RSbBVb9LPJxEcnwrcwX6ixSvaiGoomAUvu4YSxXrVgw=="],
 

@@ -7,7 +7,7 @@
     "outputLength": 32
   },
   "artifactOwaspAligned": true,
-  "artifactSourceChecksum": "b762f414369a87ad3b3e6f29030aa6eaec71af9684bcc8fd622659bda4a0b99f",
+  "artifactSourceChecksum": "dd4aad783c2c88fe27bad41fdcaf3caa49e70cfe660ece86267b8461d2b45ad7",
   "generatedBy": "bun run build:kernel",
   "inputs": [
     "Cargo.lock",

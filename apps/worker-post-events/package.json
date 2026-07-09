@@ -10,7 +10,7 @@
     "types:cf:check": "wrangler types src/cloudflare-env.d.ts --include-runtime false --strict-vars false --check"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260702.1",
+    "@cloudflare/workers-types": "^5.20260708.1",
     "typescript": "7.0.2",
     "wrangler": "^4.107.1"
   },
