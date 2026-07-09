@@ -33,9 +33,6 @@
       "PostWithComments": {
         "type": "object",
         "properties": {
-          "title": {
-            "type": "string"
-          },
           "authorId": {
             "type": "string"
           },
@@ -48,6 +45,18 @@
                 "type": "number"
               }
             ]
+          },
+          "content": {
+            "type": "string"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "id": {
+            "type": "number"
+          },
+          "title": {
+            "type": "string"
           },
           "comments": {
             "type": "array",
@@ -75,15 +84,6 @@
               ],
               "additionalProperties": false
             }
-          },
-          "content": {
-            "type": "string"
-          },
-          "createdAt": {
-            "type": "string"
-          },
-          "id": {
-            "type": "number"
           }
         },
         "required": [
@@ -100,10 +100,29 @@
       "PostWithMeta": {
         "type": "object",
         "properties": {
-          "title": {
+          "authorId": {
             "type": "string"
           },
-          "authorId": {
+          "categoryId": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "number"
+              }
+            ]
+          },
+          "content": {
+            "type": "string"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "id": {
+            "type": "number"
+          },
+          "title": {
             "type": "string"
           },
           "category": {
@@ -144,25 +163,6 @@
               }
             ]
           },
-          "categoryId": {
-            "oneOf": [
-              {
-                "type": "null"
-              },
-              {
-                "type": "number"
-              }
-            ]
-          },
-          "content": {
-            "type": "string"
-          },
-          "createdAt": {
-            "type": "string"
-          },
-          "id": {
-            "type": "number"
-          },
           "tags": {
             "type": "array",
             "items": {
@@ -202,12 +202,6 @@
       "CategoryTreeNode": {
         "type": "object",
         "properties": {
-          "children": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/CategoryTreeNode"
-            }
-          },
           "createdAt": {
             "type": "string"
           },
@@ -226,6 +220,12 @@
                 "type": "number"
               }
             ]
+          },
+          "children": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CategoryTreeNode"
+            }
           }
         },
         "required": [
@@ -258,9 +258,6 @@
                     "json": {
                       "type": "object",
                       "properties": {
-                        "title": {
-                          "type": "string"
-                        },
                         "authorId": {
                           "type": "string"
                         },
@@ -282,6 +279,9 @@
                         },
                         "id": {
                           "type": "number"
+                        },
+                        "title": {
+                          "type": "string"
                         }
                       },
                       "required": [
@@ -335,9 +335,6 @@
                       "items": {
                         "type": "object",
                         "properties": {
-                          "title": {
-                            "type": "string"
-                          },
                           "authorId": {
                             "type": "string"
                           },
@@ -359,6 +356,9 @@
                           },
                           "id": {
                             "type": "number"
+                          },
+                          "title": {
+                            "type": "string"
                           }
                         },
                         "required": [
@@ -413,9 +413,6 @@
                       "items": {
                         "type": "object",
                         "properties": {
-                          "type": {
-                            "type": "string"
-                          },
                           "createdAt": {
                             "type": "string"
                           },
@@ -427,6 +424,9 @@
                           },
                           "postId": {
                             "type": "number"
+                          },
+                          "type": {
+                            "type": "string"
                           },
                           "userId": {
                             "type": "string"
@@ -482,9 +482,6 @@
                     "json": {
                       "type": "object",
                       "properties": {
-                        "title": {
-                          "type": "string"
-                        },
                         "authorId": {
                           "type": "string"
                         },
@@ -497,6 +494,18 @@
                               "type": "number"
                             }
                           ]
+                        },
+                        "content": {
+                          "type": "string"
+                        },
+                        "createdAt": {
+                          "type": "string"
+                        },
+                        "id": {
+                          "type": "number"
+                        },
+                        "title": {
+                          "type": "string"
                         },
                         "comments": {
                           "type": "array",
@@ -524,15 +533,6 @@
                             ],
                             "additionalProperties": false
                           }
-                        },
-                        "content": {
-                          "type": "string"
-                        },
-                        "createdAt": {
-                          "type": "string"
-                        },
-                        "id": {
-                          "type": "number"
                         }
                       },
                       "required": [
@@ -585,10 +585,29 @@
                     "json": {
                       "type": "object",
                       "properties": {
-                        "title": {
+                        "authorId": {
                           "type": "string"
                         },
-                        "authorId": {
+                        "categoryId": {
+                          "oneOf": [
+                            {
+                              "type": "null"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ]
+                        },
+                        "content": {
+                          "type": "string"
+                        },
+                        "createdAt": {
+                          "type": "string"
+                        },
+                        "id": {
+                          "type": "number"
+                        },
+                        "title": {
                           "type": "string"
                         },
                         "category": {
@@ -628,25 +647,6 @@
                               "additionalProperties": false
                             }
                           ]
-                        },
-                        "categoryId": {
-                          "oneOf": [
-                            {
-                              "type": "null"
-                            },
-                            {
-                              "type": "number"
-                            }
-                          ]
-                        },
-                        "content": {
-                          "type": "string"
-                        },
-                        "createdAt": {
-                          "type": "string"
-                        },
-                        "id": {
-                          "type": "number"
                         },
                         "tags": {
                           "type": "array",

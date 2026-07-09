@@ -15,6 +15,6 @@
     "@repo/auth-hasher-client": "workspace:*"
   },
   "peerDependencies": {
-    "typescript": "7.0.1-rc"
+    "typescript": "7.0.2"
   }
 }

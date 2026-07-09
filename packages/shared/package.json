@@ -40,18 +40,18 @@
     "dev": "bun scripts/build.ts --watch"
   },
   "devDependencies": {
-    "@ttsc/unplugin": "0.16.9",
+    "@ttsc/unplugin": "0.18.0",
     "@types/bun": "latest",
     "esbuild": "^0.28.1"
   },
   "peerDependencies": {
-    "typescript": "7.0.1-rc"
+    "typescript": "7.0.2"
   },
   "dependencies": {
     "@orpc/contract": "^1.14.6",
     "@orpc/server": "^1.14.6",
     "@repo/db": "workspace:*",
     "@standard-schema/spec": "^1.1.0",
-    "typia": "13.0.0-dev.20260703.1"
+    "typia": "13.0.0"
   }
 }

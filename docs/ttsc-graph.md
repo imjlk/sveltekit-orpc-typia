@@ -7,11 +7,11 @@ It is not part of the Cloudflare runtime path.
 
 ## Requirements
 
-- `typescript@7.0.1-rc`
-- `ttsc@0.16.9`
-- `@ttsc/graph@0.16.9`
+- `typescript@7.0.2`
+- `ttsc@0.18.0`
+- `@ttsc/graph@0.18.0`
 
-The repo pins those versions together because `@ttsc/graph` currently targets the TypeScript-Go TypeScript 7 release candidate line.
+The repo pins those versions together because `@ttsc/graph` currently targets the TypeScript-Go TypeScript 7 line.
 
 ## Local Commands
 
